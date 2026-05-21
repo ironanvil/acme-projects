@@ -1,0 +1,13 @@
+{
+  "name": "simple-acme-hello-world",
+  "version": "1.0.0",
+  "description": "A simple ACME hello world website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["acme", "hello-world"],
+  "author": "",
+  "license": "MIT"
+}
